@@ -1,0 +1,14 @@
+target/
+build/
+.idea/
+*.iml
+datos/
+*.log
+GymFit-Club.jar
+
+GymFit-Studio.jar
+iniciar-gymfit.cmd
+
+# Archivos temporales de HelpNDoc
+*.hnd-journal
+*.lck
