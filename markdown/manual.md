@@ -9,6 +9,10 @@
   - [Dar de alta a un socio](#AltaSocio)
   - [Corregir un aviso](#Validaciones)
   - [Buscar y editar una ficha](#BuscarSocios)
+  - [Bajas y reactivaciones](#Bajas)
+  - [Eliminar y deshacer](#Deshacer)
+- [Preguntas frecuentes](#FAQ)
+- [Acerca de](#AcercaDe)
 
 <a id="Introduccion"></a>
 
@@ -56,7 +60,7 @@ GymFit Manager - 1.0.0
 
 En un turno de recepción puedes encontrarte tres situaciones. Para una primera inscripción, abre un alta. Si una persona cambia de cuota, busca y edita su ficha. Cuando deja el gimnasio, puedes darla de baja y conservar sus datos para cuando vuelva. La columna Estado permite comprobar qué ha pasado con la inscripción
 
-[Dar de alta a un socio](#AltaSocio) | [Buscar y editar una ficha](#BuscarSocios)
+[Dar de alta a un socio](#AltaSocio) | [Buscar y editar una ficha](#BuscarSocios) | [Bajas y reactivaciones](#Bajas) | [Eliminar y deshacer](#Deshacer)
 
 <a id="AltaSocio"></a>
 
@@ -84,7 +88,7 @@ Cuando coinciden el nombre completo y la fecha de nacimiento con los de otra fic
 
 ![Corregir un aviso](../capturas/02-error-validacion.png)
 
-[Dar de alta a un socio](#AltaSocio)
+[Dar de alta a un socio](#AltaSocio) | [Preguntas frecuentes](#FAQ)
 
 <a id="BuscarSocios"></a>
 
@@ -99,3 +103,57 @@ Cuando coinciden el nombre completo y la fecha de nacimiento con los de otra fic
 4. Para copiar el nombre completo, abre el menú de la fila con el botón derecho y elige "Copiar nombre". Para volver a ver el listado completo, borra el texto del buscador
 
 ![Buscar y editar una ficha](../capturas/05-edicion.png)
+
+[Bajas y reactivaciones](#Bajas) | [Eliminar y deshacer](#Deshacer)
+
+<a id="Bajas"></a>
+
+## Bajas y reactivaciones
+
+1. Localiza la ficha y abre el menú de su fila. Elige "Dar de baja" y comprueba el nombre del aviso
+
+2. Confirma la baja y revisa la columna Estado. La fila sigue en la tabla con el estado Baja
+
+3. Si la persona vuelve al gimnasio, abre el menú de esa misma fila y elige "Reactivar socio". Comprueba que su estado vuelve a ser Activo
+
+[Eliminar y deshacer](#Deshacer)
+
+<a id="Deshacer"></a>
+
+## Eliminar y deshacer
+
+Selecciona la ficha y pulsa Supr. Antes de confirmar, lee el nombre que aparece en el aviso. "Volver" te devuelve al listado. Si confirmas, la fila desaparece
+
+Si has eliminado una ficha por error, pulsa Ctrl+Z antes de guardar otro cambio o cerrar la aplicación. La ficha vuelve a la tabla y la recuperación también se guarda en el archivo de socios. Deshacer solo conserva la última operación guardada de esa sesión
+
+[Buscar y editar una ficha](#BuscarSocios)
+
+<a id="FAQ"></a>
+
+## Preguntas frecuentes
+
+¿Por qué me pide descartar cambios? Hay datos escritos en el formulario que todavía no has guardado. Pulsa "Volver" si quieres conservarlos, guarda la ficha y después cambia de tarea
+
+¿Vaciar el formulario borra un socio? Las fichas de la tabla se conservan. Se pierden los cambios pendientes del formulario si confirmas que quieres limpiarlo
+
+¿Por qué veo menos fichas? Revisa el buscador. Mientras tenga texto, la tabla solo muestra los nombres que contienen ese fragmento
+
+¿Tengo que rellenar el IBAN? Puedes dejarlo vacío y añadirlo más adelante con "Editar ficha"
+
+¿Qué hago si falla el guardado? Mantén abierto el formulario. Comprueba que queda espacio y que tienes permiso de escritura en la carpeta de datos. Después vuelve a pulsar Guardar
+
+[Corregir un aviso](#Validaciones) | [Eliminar y deshacer](#Deshacer)
+
+<a id="AcercaDe"></a>
+
+## Acerca de
+
+GymFit Manager se desarrolló para la práctica de Desarrollo de Interfaces de 2.º de DAM. La aplicación está pensada para practicar tareas de recepción con datos ficticios. El manual acompaña a la versión 1.0.0
+
+Autora: Marta González González
+
+Palabra del día:
+
+GymFit Manager - 1.0.0
+
+[Introducción](#Introduccion)
