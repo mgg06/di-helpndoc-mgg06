@@ -5,6 +5,8 @@
 - [Introducción](#Introduccion)
 - [Requisitos e instalación](#Instalacion)
 - [Primeros pasos](#PrimerosPasos)
+- [Uso de la aplicación](#Uso)
+  - [Dar de alta a un socio](#AltaSocio)
 
 <a id="Introduccion"></a>
 
@@ -43,3 +45,27 @@ Pulsa F1 con el cursor en el buscador para abrir la ayuda de búsqueda. Si está
 GymFit Manager - 1.0.0
 
 ![Primeros pasos](../capturas/04-formulario.png)
+
+[Dar de alta a un socio](#AltaSocio)
+
+<a id="Uso"></a>
+
+## Uso de la aplicación
+
+En un turno de recepción puedes encontrarte tres situaciones. Para una primera inscripción, abre un alta. Si una persona cambia de cuota, busca y edita su ficha. Cuando deja el gimnasio, puedes darla de baja y conservar sus datos para cuando vuelva. La columna Estado permite comprobar qué ha pasado con la inscripción
+
+[Dar de alta a un socio](#AltaSocio)
+
+<a id="AltaSocio"></a>
+
+## Dar de alta a un socio
+
+1. Pulsa Ctrl+N. Escribe Socio en el nombre y Ejemplo en los apellidos
+
+2. Introduce 01/01/2000 como fecha de nacimiento o elígela en el calendario. Selecciona Sevilla en la lista de provincias
+
+3. Elige la cuota Joven y marca Spinning. Solo puedes elegir una cuota, aunque puedes marcar varias clases. Para este ejemplo deja el IBAN vacío
+
+4. Revisa el resumen y pulsa "Guardar socio". La aplicación quita el filtro de búsqueda, selecciona la nueva fila y muestra un aviso con el nombre guardado
+
+![Dar de alta a un socio](../capturas/03-alta-guardada.png)
