@@ -37,3 +37,19 @@ GymFit Manager es una aplicación de escritorio para la recepción de un gimnasi
 | Acerca de | `AcercaDe` |
 
 
+## Elementos de la biblioteca
+
+| Captura | Qué se ve |
+| --- | --- |
+| `principal.png` | La pantalla al abrir GymFit |
+| `04-formulario.png` | El formulario antes de guardar el alta |
+| `03-alta-guardada.png` | El resultado después de guardar un alta |
+| `02-error-validacion.png` | El aviso que aparece al intentar guardar |
+| `05-edicion.png` | El formulario al editar una ficha |
+
+- `NombreApp` = GymFit Manager
+- `Version` = 1.0.0
+
+## Uso de IA
+
+Se ha utilizado IA de forma puntual para resolver dudas sobre opciones de configuración en HelpNDoc y formato en Markdown.
