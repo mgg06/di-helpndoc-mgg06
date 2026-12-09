@@ -7,6 +7,8 @@
 - [Primeros pasos](#PrimerosPasos)
 - [Uso de la aplicación](#Uso)
   - [Dar de alta a un socio](#AltaSocio)
+  - [Corregir un aviso](#Validaciones)
+  - [Buscar y editar una ficha](#BuscarSocios)
 
 <a id="Introduccion"></a>
 
@@ -46,7 +48,7 @@ GymFit Manager - 1.0.0
 
 ![Primeros pasos](../capturas/04-formulario.png)
 
-[Dar de alta a un socio](#AltaSocio)
+[Dar de alta a un socio](#AltaSocio) | [Buscar y editar una ficha](#BuscarSocios)
 
 <a id="Uso"></a>
 
@@ -54,7 +56,7 @@ GymFit Manager - 1.0.0
 
 En un turno de recepción puedes encontrarte tres situaciones. Para una primera inscripción, abre un alta. Si una persona cambia de cuota, busca y edita su ficha. Cuando deja el gimnasio, puedes darla de baja y conservar sus datos para cuando vuelva. La columna Estado permite comprobar qué ha pasado con la inscripción
 
-[Dar de alta a un socio](#AltaSocio)
+[Dar de alta a un socio](#AltaSocio) | [Buscar y editar una ficha](#BuscarSocios)
 
 <a id="AltaSocio"></a>
 
@@ -69,3 +71,31 @@ En un turno de recepción puedes encontrarte tres situaciones. Para una primera 
 4. Revisa el resumen y pulsa "Guardar socio". La aplicación quita el filtro de búsqueda, selecciona la nueva fila y muestra un aviso con el nombre guardado
 
 ![Dar de alta a un socio](../capturas/03-alta-guardada.png)
+
+[Corregir un aviso](#Validaciones) | [Buscar y editar una ficha](#BuscarSocios)
+
+<a id="Validaciones"></a>
+
+## Corregir un aviso
+
+Si una fecha como 31/02/2003 impide guardar el alta, corrige el día en el mismo formulario. También se rechazan fechas futuras. El nombre admite hasta 80 caracteres y los apellidos hasta 120. Si introduces un IBAN, debe ser español, tener 24 caracteres una vez retirados los espacios y superar la comprobación de los dígitos de control
+
+Cuando coinciden el nombre completo y la fecha de nacimiento con los de otra ficha, busca esa persona antes de intentarlo otra vez. El programa reconoce el mismo nombre aunque cambies las mayúsculas o quites las tildes
+
+![Corregir un aviso](../capturas/02-error-validacion.png)
+
+[Dar de alta a un socio](#AltaSocio)
+
+<a id="BuscarSocios"></a>
+
+## Buscar y editar una ficha
+
+1. Pulsa Ctrl+F y escribe parte del nombre o de los apellidos. Para encontrar la ficha de Socio Ejemplo puedes buscar ejemplo
+
+2. Haz doble clic en su fila o selecciónala y pulsa Intro. Verifica el nombre que aparece en el formulario
+
+3. Cambia la cuota o las clases y pulsa "Guardar cambios". Si necesitas otra alta, pulsa Ctrl+N antes de introducir sus datos
+
+4. Para copiar el nombre completo, abre el menú de la fila con el botón derecho y elige "Copiar nombre". Para volver a ver el listado completo, borra el texto del buscador
+
+![Buscar y editar una ficha](../capturas/05-edicion.png)
